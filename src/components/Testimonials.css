@@ -1,0 +1,34 @@
+.testimonials {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.testimonials h2 {
+  color: white;
+  font-size: 42px;
+  margin-bottom: 40px;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 30px;
+}
+
+.testimonial-card {
+  background: white;
+  color: #222;
+  padding: 30px;
+  border-radius: 18px;
+}
+
+.stars {
+  color: gold;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.testimonial-card h4 {
+  margin-top: 20px;
+  color: #0077b6;
+}
